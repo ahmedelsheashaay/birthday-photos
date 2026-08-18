@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Please Add The Photos Of The Birthday Here!</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Please Add The Photos Of The Birthday Here!</h1>
+    <p class="subtitle">Pick or take a photo, then download it to your device</p>
+
+    <div class="actions">
+      <button id="chooseBtn" class="btn">Choose Photo</button>
+      <button id="cameraBtn" class="btn btn-outline">Take Photo</button>
+      <button id="downloadAllBtn" class="btn btn-accent" hidden>Download All</button>
+    </div>
+
+    <input type="file" id="filePicker" accept="image/*" multiple hidden />
+    <input type="file" id="cameraInput" accept="image/*" capture="environment" hidden />
+
+    <p id="error" class="error"></p>
+    <p id="uploadStatus" class="upload-status" hidden></p>
+
+    <div id="folder" class="folder" hidden>
+      <div class="folder-header">
+        <span class="folder-icon">&#128193;</span>
+        <span class="folder-name">Birthday Photos</span>
+        <span id="folderInfo" class="folder-info"></span>
+      </div>
+      <div id="gallery" class="gallery"></div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
